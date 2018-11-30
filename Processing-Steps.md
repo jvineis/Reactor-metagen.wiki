@@ -14,4 +14,12 @@ megahit v1.0.6
 ### Anvio database creation, COGs, ...
 ### Binning
 ### CheckM analysis of Bins
+    create a directory that contains all of the fasta files of each bin created in ANVIO.
+    checkm tree --nt all_genomes/ all_genomes_checkm -x fa
+    checkm tree_qa all_genomes_checkm -o 2 -f all_genomes_summary.txt --tab_table
+    checkm tree_qa all_genomes_checkm -o 4 -f all_genomes_genome_tree.tre
+    checkm lineage_set all_genomes_checkm all_genomes_markers
+    checkm analyze all_genomes_markers all_genomes all_genomes_analyze -t 10 -x fa
+    checkm qa all_genomes_markers all_genomes_analyze
+
 

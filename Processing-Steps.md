@@ -2,7 +2,7 @@
 megahit v1.0.6
 
 ### Project Description
-### DNA extractoin
+### DNA extraction
 ### Library Preparation and Sequencing
 ### DNA quality filtering
 ### Assembly - run on the servers at the Marine Biological Laboratory on a machine with 1TB memory
